@@ -1,3 +1,11 @@
+# Signal Cult has moved
+
+[Signal Cult for VCV Rack](https://rewired.github.io/signal-cult-rack/) · [Documentation](https://rewired.github.io/signal-cult-rack/patchport/) · [Source and issues](https://github.com/rewired/signal-cult-rack) · [Current releases](https://github.com/rewired/signal-cult-rack/releases)
+
+This repository preserves earlier releases, downloads and links. The original README follows for historical reference.
+
+---
+
 # Signal Cult Patchport
 
 [Signal Cult for VCV Rack](https://rewired.github.io/signal-cult-vcv/) · [Visual manual](https://rewired.github.io/signal-cult-vst3-vcv/) · [Downloads](https://github.com/rewired/signal-cult-vst3-vcv/releases/latest)
